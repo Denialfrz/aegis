@@ -1,34 +1,34 @@
-# Environment variables
+
+# Environment and secrets
 .env
 .env.*
 !.env.example
 
-# Node
+# Frontend
 node_modules/
 dist/
 .vite/
+coverage/
 
 # Go
 *.exe
 *.test
 coverage.out
 
-# IDE
+# Editors
 .vscode/
 .idea/
 
-# OS
+# Operating systems
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Logs
+# Logs and temporary files
 *.log
-
-# Temporary
 tmp/
 temp/
 
-# Local data
+# Local database and backups
 data/
 backups/
