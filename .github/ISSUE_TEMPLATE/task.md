@@ -1,4 +1,3 @@
-
 ---
 name: Development Task
 about: Create a development task for AEGIS
